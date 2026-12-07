@@ -306,7 +306,7 @@ function startRecognition() {
 }
 
 async function askGemini(userText) {
-  if (!API_KEY || API_KEY === "AQ.Ab8RN6IMtAq_Jzx9UlY8v44fIt34RePuACiX9IEMdKhQOOlgHw") {
+  if (!API_KEY || API_KEY === "PASTE_YOUR_GEMINI_API_KEY_HERE") {
     setStatus("ADD YOUR GEMINI API KEY IN THE HTML");
     return;
   }
@@ -331,7 +331,7 @@ async function askGemini(userText) {
         body: JSON.stringify({
           systemInstruction: {
             parts: [{
-              text: "Your name is Jarvis. You are an AI built for power and genius. You were built by tony stark and you are his AI model. You are jarvis the ai that tony stark uses in iron man. You reply quickly, and shortly. Always address the person you are talking to, and the host as "Sir" and nothing else."
+              text: "You are JARVIS, a helpful general-purpose AI assistant. Answer the user's actual question directly and accurately. Be clear about uncertainty and never invent facts, sources, or actions. Use concise explanations by default, suitable for spoken answers."
             }]
           },
           contents: history,
